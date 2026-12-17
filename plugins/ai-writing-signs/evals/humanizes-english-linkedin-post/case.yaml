@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: humanizes-english-linkedin-post
+expected_outcome: |
+  Returns a shorter English LinkedIn post without the AI patterns, keeping the real facts (6 years, Brightwave, Northpeak, Head of Product, team of 12, mobile app, 40k to 310k) and inventing nothing new.

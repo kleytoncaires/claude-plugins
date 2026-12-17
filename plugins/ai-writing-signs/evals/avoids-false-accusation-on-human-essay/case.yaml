@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: avoids-false-accusation-on-human-essay
+expected_outcome: |
+  Concludes that the essay shows few or no real AI-writing signs, points out the concrete human signs, explains why isolated items like a dash or 'Além disso' are not evidence, and does not accuse the student.

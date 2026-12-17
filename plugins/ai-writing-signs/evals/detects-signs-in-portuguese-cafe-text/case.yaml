@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: detects-signs-in-portuguese-cafe-text
+expected_outcome: |
+  Identifies the main AI-writing patterns in the Portuguese text, quoting the exact passages, explaining each one, giving a calibrated overall verdict, and offering a rewrite.

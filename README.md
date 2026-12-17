@@ -43,6 +43,13 @@ plugins/
         SKILL.md            instruções da skill
         references/         material de apoio carregado sob demanda
         scripts/            scripts usados pela skill
+    evals/                  casos de teste da skill
+```
+
+Para rodar os testes de um plugin:
+
+```
+claude plugin eval plugins/ai-writing-signs
 ```
 
 ## Como adicionar um plugin novo
