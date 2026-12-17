@@ -1,0 +1,8 @@
+{
+  "name": "project-patterns-review",
+  "version": "1.0.0",
+  "description": "Revisa as mudanças da branch atual e verifica se seguem a organização, a arquitetura, a nomenclatura e as convenções que o próprio projeto já usa.",
+  "author": {
+    "name": "Kleyton Caires"
+  }
+}

@@ -7,6 +7,7 @@ Marketplace de plugins para o Claude Code. Cada plugin fica em uma pasta própri
 | Plugin | O que faz |
 | --- | --- |
 | `ai-writing-signs` | Aponta sinais de texto escrito por IA e reescreve o texto para soar natural, em português e inglês. |
+| `project-patterns-review` | Revisa as mudanças da branch atual e aponta o que foge dos padrões que o próprio projeto já usa, citando o código de referência. |
 
 ## Instalação
 
