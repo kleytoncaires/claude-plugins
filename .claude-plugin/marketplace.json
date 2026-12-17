@@ -1,0 +1,22 @@
+{
+  "name": "kleyton-plugins",
+  "owner": {
+    "name": "Kleyton Caires"
+  },
+  "metadata": {
+    "description": "Plugins e skills pessoais para o Claude Code e o Claude.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "ai-writing-signs",
+      "description": "Detecta e remove sinais de texto escrito por IA, em português e inglês, com base no guia \"Signs of AI writing\" da Wikipedia.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Kleyton Caires"
+      },
+      "source": "./plugins/ai-writing-signs",
+      "category": "writing"
+    }
+  ]
+}

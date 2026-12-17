@@ -1,0 +1,8 @@
+{
+  "name": "ai-writing-signs",
+  "version": "1.0.0",
+  "description": "Detecta e remove sinais de texto escrito por IA, em português e inglês, com base no guia \"Signs of AI writing\" da Wikipedia.",
+  "author": {
+    "name": "Kleyton Caires"
+  }
+}
